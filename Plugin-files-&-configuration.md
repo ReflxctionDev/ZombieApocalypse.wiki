@@ -1,5 +1,11 @@
 This page contains information about every file the plugin uses, either for configuring or saving data.
 
+**Page content**
+> 1. [Configuration](https://github.com/ReflxctionDev/ZombieApocalypse/wiki/Plugin-files-&-configuration#configuration)
+> 2. [Settings](https://github.com/ReflxctionDev/ZombieApocalypse/wiki/Plugin-files-&-configuration#settings)
+> 3. [GUIs](https://github.com/ReflxctionDev/ZombieApocalypse/wiki/Plugin-files-&-configuration#guis)
+> 4. [Storage](https://github.com/ReflxctionDev/ZombieApocalypse/wiki/Plugin-files-&-configuration#storage)
+___
 # Configuration
 General files for configurations
 
