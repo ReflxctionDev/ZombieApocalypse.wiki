@@ -1,8 +1,8 @@
 This page will guide you around installing the plugin.
 
 **Page content**
-> 1. [Prerequisites](https://github.com/ReflxctionDev/ZombieApocalypseMinigame/wiki/Installation)
-> 2. [Installing](https://github.com/ReflxctionDev/ZombieApocalypseMinigame/wiki/Installation#Installing)
+> 1. [Prerequisites](https://github.com/ReflxctionDev/ZombieApocalypse/wiki/Installation)
+> 2. [Installing](https://github.com/ReflxctionDev/ZombieApocalypse/wiki/Installation#Installing)
 ___
 # Prerequisites
 1. **Server platform**: You will need *either*:
